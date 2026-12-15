@@ -79,4 +79,13 @@ Every notebook can be opened and run on Google Colab directly from the links bel
 | Operational Identity | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/harness_engineering/blob/main/ch05/ch05_operational_identity.ipynb) |
 | Actor Chains and Authority | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/harness_engineering/blob/main/ch05/ch05_actor_chains_and_authority.ipynb) |
 
+**External resources for Chapter 5**
+
+The read-only agent experiment for this chapter has its own code, data and run records, so it lives outside this repo. See [ch05/book_ch05_README.md](ch05/book_ch05_README.md) for an overview and how to reproduce the numbers.
+
+| Resource | Link |
+|---|---|
+| Experiment repository (code, scenarios, run records) | [Nicolepcx/read_only_agent_weight_space_programming](https://github.com/Nicolepcx/read_only_agent_weight_space_programming) |
+| Dataset (edit weights, activation captures, full run records, ~24 GB) | [nicolepcx/read-only-agent-identity](https://huggingface.co/datasets/nicolepcx/read-only-agent-identity) |
+
 
