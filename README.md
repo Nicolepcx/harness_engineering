@@ -80,4 +80,3 @@ Every notebook can be opened and run on Google Colab directly from the links bel
 | Actor Chains and Authority | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/harness_engineering/blob/main/ch05/ch05_actor_chains_and_authority.ipynb) |
 
 
-__NOTE:__ You may need to run the notebooks with a GPU. 
