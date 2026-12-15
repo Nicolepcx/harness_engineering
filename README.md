@@ -73,5 +73,11 @@ Every notebook can be opened and run on Google Colab directly from the links bel
 | Long-Running Skill State (LangGraph) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/harness_engineering/blob/main/ch04/ch04_long_running_skill_state_langgraph.ipynb) |
 | Skill Evolution | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/harness_engineering/blob/main/ch04/ch04_skill_evolution.ipynb) |
 
+### Chapter 5 — Agent Identity: The Durable Boundary
+| Notebook | Colab |
+|---|---|
+| Operational Identity | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/harness_engineering/blob/main/ch05/ch05_operational_identity.ipynb) |
+| Actor Chains and Authority | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/harness_engineering/blob/main/ch05/ch05_actor_chains_and_authority.ipynb) |
+
 
 __NOTE:__ You may need to run the notebooks with a GPU. 
